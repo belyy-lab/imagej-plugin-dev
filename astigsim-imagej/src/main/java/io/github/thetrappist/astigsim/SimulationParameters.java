@@ -20,7 +20,7 @@ public class SimulationParameters {
 	// ----- sCMOS camera
 	public int widthPx = 256;
 	public int heightPx = 256;
-	public double pixelSize = 100; // nm, back-projected into the sample
+	public double pixelSize = 80; // nm, back-projected into the sample
 	public double quantumEfficiency = 0.8;
 	public double readNoiseE = 1.5; // rms electrons
 	public double gainEPerAdu = 0.5; // electrons per ADU
