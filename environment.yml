@@ -1,0 +1,13 @@
+# Conda environment for building the ImageJ plugins in this repository.
+#   conda env create -f environment.yml
+#   conda activate imagej-dev
+#   mvn clean package
+name: imagej-dev
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  # JDK 8 matches the Java that the target Fiji runs on. The pom also builds
+  # Java 8 bytecode with newer JDKs, so a newer JDK works if needed.
+  - openjdk=8
+  - maven

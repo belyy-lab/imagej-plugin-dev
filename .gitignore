@@ -1,0 +1,9 @@
+target/
+.claude/settings.local.json
+# IDEs
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+	<modelVersion>4.0.0</modelVersion>
+
+	<!--
+		Aggregator only: builds every plugin listed in <modules> with one command.
+		It is NOT the plugins' parent. Each plugin keeps pom-scijava as its own
+		parent, so plugins can target different Fiji/pom-scijava versions.
+	-->
+	<groupId>io.github.thetrappist</groupId>
+	<artifactId>imagej-plugin-dev</artifactId>
+	<version>0.1.0-SNAPSHOT</version>
+	<packaging>pom</packaging>
+
+	<name>ImageJ plugin development</name>
+	<description>Workspace for developing and building ImageJ2 / Fiji plugins.</description>
+
+	<modules>
+		<module>astigsim-imagej</module>
+	</modules>
+</project>
