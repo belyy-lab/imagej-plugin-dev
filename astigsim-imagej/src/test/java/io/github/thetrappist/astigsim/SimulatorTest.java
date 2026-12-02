@@ -10,7 +10,7 @@ import org.apache.commons.math3.random.RandomDataGenerator;
 import org.apache.commons.math3.random.Well19937c;
 import org.junit.Test;
 
-/** Tests of the ImageJ-independent simulation code (mirrors the Python tests). */
+/** Tests of the ImageJ-independent simulation code. */
 public class SimulatorTest {
 
 	private static SimulationParameters small() {

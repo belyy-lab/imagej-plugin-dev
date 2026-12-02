@@ -17,7 +17,7 @@ import org.apache.commons.math3.random.Well19937c;
  */
 public final class BeadStackSimulator {
 
-	/** Ground-truth columns; same names as the Python truth CSV (minus "fov"). */
+	/** Ground-truth table columns. */
 	public static final List<String> TRUTH_COLUMNS = Arrays.asList("frame",
 		"z_index", "repeat", "bead_id", "x_nm", "y_nm", "x_px", "y_px",
 		"z_bead_nm", "z_focus_nm", "z_rel_nm", "sigma_x_nm", "sigma_y_nm",

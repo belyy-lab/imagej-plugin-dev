@@ -5,10 +5,7 @@ own folder, listed in the root `pom.xml` `<modules>` (an aggregator, NOT the plu
 parent: each plugin keeps `pom-scijava` as its parent). See README.md.
 
 ## Plugins
-- `astigsim-imagej/`: simulates astigmatic bead Z-stacks. Java port of the Python
-  `astigsim` package in ../Claude-tests; keep the model, parameter names and conventions
-  in sync. Keep its artifactId `astigsim-imagej` (the user has that jar installed in Fiji;
-  a renamed jar would duplicate the classes).
+- `astigsim-imagej/`: simulates astigmatic bead Z-stacks.
 
 ## Build
 - Conda env `imagej-dev` (JDK 8 + Maven, from environment.yml).
