@@ -16,6 +16,7 @@ public class SimulatorTest {
 	private static SimulationParameters small() {
 		final SimulationParameters p = new SimulationParameters();
 		p.widthPx = p.heightPx = 48;
+		p.pixelSize = 100;
 		p.nBeads = 3;
 		p.minSeparation = 1200;
 		p.edgeMargin = 800;
@@ -92,12 +93,15 @@ public class SimulatorTest {
 	public void beadPlacementConstraints() {
 		final SimulationParameters p = new SimulationParameters();
 		p.widthPx = p.heightPx = 64;
+		p.pixelSize = 100;
 		p.nBeads = 10;
 		p.minSeparation = 1000;
 		p.edgeMargin = 500;
 		final Beads b = Beads.place(p, new RandomDataGenerator(new Well19937c(0)));
+		final double lo = -0.5 * p.pixelSize + p.edgeMargin;
+		final double hi = (p.widthPx - 0.5) * p.pixelSize - p.edgeMargin;
 		for (int i = 0; i < b.size(); i++) {
-			assertTrue(b.x[i] >= -50 + 500 && b.x[i] <= 63.5 * 100 - 500);
+			assertTrue(b.x[i] >= lo && b.x[i] <= hi);
 			for (int k = i + 1; k < b.size(); k++) {
 				assertTrue(Math.hypot(b.x[i] - b.x[k], b.y[i] - b.y[k]) >= 1000);
 			}
@@ -137,8 +141,8 @@ public class SimulatorTest {
 			final int bi = best % 48, bj = best / 48;
 			double dmin = Double.MAX_VALUE;
 			for (int b = 0; b < r.beads.size(); b++) {
-				dmin = Math.min(dmin, Math.hypot(r.beads.x[b] / 100 - bi, r.beads.y[b] /
-					100 - bj));
+				dmin = Math.min(dmin, Math.hypot(r.beads.x[b] / p.pixelSize - bi,
+					r.beads.y[b] / p.pixelSize - bj));
 			}
 			assertTrue("max pixel " + dmin + " px from nearest bead", dmin < 1.5);
 		}

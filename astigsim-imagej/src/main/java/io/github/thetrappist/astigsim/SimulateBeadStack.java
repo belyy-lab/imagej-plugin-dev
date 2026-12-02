@@ -68,11 +68,11 @@ public class SimulateBeadStack implements Command {
 	@Parameter(visibility = ItemVisibility.MESSAGE, persist = false)
 	String cameraHeader = "<html><b>sCMOS camera</b>";
 	@Parameter(label = "Width (px)", min = "4")
-	int widthPx = 128;
+	int widthPx = 256;
 	@Parameter(label = "Height (px)", min = "4")
-	int heightPx = 128;
+	int heightPx = 256;
 	@Parameter(label = "Pixel size (nm)", min = "1")
-	double pixelSize = 100;
+	double pixelSize = 80;
 	@Parameter(label = "Quantum efficiency", min = "0.01", max = "1",
 		stepSize = "0.05")
 	double quantumEfficiency = 0.8;

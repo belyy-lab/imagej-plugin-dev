@@ -39,6 +39,7 @@ public class SimulateBeadStackTest {
 		final SimulateBeadStack cmd = new SimulateBeadStack();
 		context.inject(cmd);
 		cmd.widthPx = cmd.heightPx = 40;
+		cmd.pixelSize = 100;
 		cmd.nBeads = 2;
 		cmd.minSeparation = 1000; // default 2000 nm barely fits in 40 px
 		cmd.zStep = 400; // -800..800 -> 5 planes
@@ -62,7 +63,8 @@ public class SimulateBeadStackTest {
 
 		final CalibratedAxis x = ds.axis(0), z = ds.axis(2);
 		assertEquals("µm", x.unit());
-		assertEquals(0.1, x.calibratedValue(1) - x.calibratedValue(0), 1e-12);
+		assertEquals(cmd.pixelSize / 1000, x.calibratedValue(1) - x.calibratedValue(0),
+			1e-12);
 		assertEquals(-0.8, ((LinearAxis) z).origin(), 1e-12);
 		assertEquals(0.4, ((LinearAxis) z).scale(), 1e-12);
 
