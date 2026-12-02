@@ -1,9 +1,8 @@
 package io.github.thetrappist.astigsim;
 
 /**
- * All simulation parameters, with the same names, units and defaults as the
- * Python {@code astigsim} package. Lengths are in nanometres unless the name
- * says otherwise.
+ * All simulation parameters and their defaults. Lengths are in nanometres
+ * unless the name says otherwise.
  */
 public class SimulationParameters {
 
@@ -19,8 +18,8 @@ public class SimulationParameters {
 	public double bY = 0;
 
 	// ----- sCMOS camera
-	public int widthPx = 128;
-	public int heightPx = 128;
+	public int widthPx = 256;
+	public int heightPx = 256;
 	public double pixelSize = 100; // nm, back-projected into the sample
 	public double quantumEfficiency = 0.8;
 	public double readNoiseE = 1.5; // rms electrons

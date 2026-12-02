@@ -5,7 +5,7 @@ import org.apache.commons.math3.special.Erf;
 /**
  * Renders pixel-integrated elliptical Gaussians.
  * <p>
- * Coordinate convention (same as the Python package and most SMLM fitters):
+ * Coordinate convention (same as most SMLM fitters):
  * pixel (row j, column i) covers [i-0.5, i+0.5) x [j-0.5, j+0.5), so a spot
  * at x = 3.0 is centred on column 3. x is the column index.
  */

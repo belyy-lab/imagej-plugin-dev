@@ -2,10 +2,7 @@
 
 An ImageJ2 / Fiji command that simulates Z-stacks of fluorescent beads on a
 coverslip, imaged with an astigmatic PSF. Use it to develop and test 3D SMLM
-calibration. It is a Java port of the Python
-[`astigsim`](../../Claude-tests) package and uses the same model, parameter
-names, defaults and coordinate conventions. Fitting of the 2D Gaussians will
-be added later.
+calibration. Fitting of the 2D Gaussians will be added later.
 
 ## Build
 
@@ -38,9 +35,9 @@ It launches ImageJ and opens the dialog.
 - **Bead Z-stack:** a 16-bit image. Its axes are X, Y, Z, or X, Y, Time, Z
   when *Frames per step* > 1. X and Y are calibrated in µm, and Z is
   calibrated to the focus position (µm).
-- **Ground truth:** a table with one row per bead per frame. The columns
-  match the Python truth CSV (`x_px`, `y_px`, `z_focus_nm`, `z_rel_nm`,
-  `sigma_x_nm`, `sigma_y_nm`, `photons`, ...).
+- **Ground truth:** a table with one row per bead per frame. Its columns
+  include `x_px`, `y_px`, `z_focus_nm`, `z_rel_nm`, `sigma_x_nm`,
+  `sigma_y_nm` and `photons`.
 
 Save the stack with *File › Save As › OME-TIFF...* (Bio-Formats) if needed.
 
@@ -57,8 +54,7 @@ Save the stack with *File › Save As › OME-TIFF...* (Bio-Formats) if needed.
 - **Camera (sCMOS):** `ADU = (Poisson(QE·photons) + N(0, read noise)) / gain + offset`,
   rounded and clipped to the bit depth.
 
-Random numbers come from commons-math3. For the same seed, the Java and
-Python versions do **not** produce identical pixels. They agree statistically.
+Random numbers come from commons-math3.
 
 ## Layout
 
