@@ -6,6 +6,7 @@ is a self-contained Maven project in its own folder.
 | Plugin | Description |
 |---|---|
 | [astigsim-imagej](astigsim-imagej/) | Simulates astigmatic bead Z-stacks for 3D SMLM calibration |
+| [gel-densitometry-imagej](gel-densitometry-imagej/) | Measures gel band intensities with same-lane background subtraction |
 
 ## Set up the build environment (once)
 

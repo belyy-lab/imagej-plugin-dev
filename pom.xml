@@ -19,5 +19,6 @@
 
 	<modules>
 		<module>astigsim-imagej</module>
+		<module>gel-densitometry-imagej</module>
 	</modules>
 </project>

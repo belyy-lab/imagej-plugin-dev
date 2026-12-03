@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+	<modelVersion>4.0.0</modelVersion>
+
+	<!--
+		pom-scijava 40.0.0 manages the same versions as the target Fiji
+		(ImageJ 2.16.0 with ImageJ 1.54) and compiles for Java 8.
+	-->
+	<parent>
+		<groupId>org.scijava</groupId>
+		<artifactId>pom-scijava</artifactId>
+		<version>40.0.0</version>
+		<relativePath />
+	</parent>
+
+	<groupId>io.github.thetrappist</groupId>
+	<artifactId>gel-densitometry-imagej</artifactId>
+	<version>0.1.0-SNAPSHOT</version>
+
+	<name>Gel Densitometry</name>
+	<description>Fiji command for measuring gel band intensities with same-lane background subtraction.</description>
+	<url>https://github.com/TheTrappist/imagej-plugin-dev</url>
+	<inceptionYear>2026</inceptionYear>
+	<organization>
+		<name>TheTrappist</name>
+		<url>https://github.com/TheTrappist</url>
+	</organization>
+	<licenses>
+		<license>
+			<name>MIT License</name>
+			<url>https://opensource.org/licenses/MIT</url>
+			<distribution>repo</distribution>
+		</license>
+	</licenses>
+
+	<developers>
+		<developer>
+			<id>TheTrappist</id>
+			<name>TheTrappist</name>
+			<url>https://github.com/TheTrappist</url>
+			<roles>
+				<role>lead</role>
+				<role>developer</role>
+				<role>maintainer</role>
+			</roles>
+		</developer>
+	</developers>
+	<contributors>
+		<contributor>
+			<name>None</name>
+		</contributor>
+	</contributors>
+
+	<mailingLists>
+		<mailingList>
+			<name>Image.sc Forum</name>
+			<archive>https://forum.image.sc/tag/imagej</archive>
+		</mailingList>
+	</mailingLists>
+
+	<scm>
+		<connection>scm:git:https://github.com/TheTrappist/imagej-plugin-dev</connection>
+		<developerConnection>scm:git:git@github.com:TheTrappist/imagej-plugin-dev</developerConnection>
+		<tag>HEAD</tag>
+		<url>https://github.com/TheTrappist/imagej-plugin-dev</url>
+	</scm>
+	<issueManagement>
+		<system>GitHub Issues</system>
+		<url>https://github.com/TheTrappist/imagej-plugin-dev/issues</url>
+	</issueManagement>
+	<ciManagement>
+		<system>None</system>
+	</ciManagement>
+
+	<properties>
+		<package-name>io.github.thetrappist.geldens</package-name>
+		<main-class>io.github.thetrappist.geldens.MeasureGelBands</main-class>
+		<license.licenseName>mit</license.licenseName>
+		<license.copyrightOwners>TheTrappist</license.copyrightOwners>
+	</properties>
+
+	<repositories>
+		<repository>
+			<id>scijava.public</id>
+			<url>https://maven.scijava.org/content/groups/public</url>
+		</repository>
+	</repositories>
+
+	<dependencies>
+		<!-- Command registration and the options dialog -->
+		<dependency>
+			<groupId>org.scijava</groupId>
+			<artifactId>scijava-common</artifactId>
+		</dependency>
+		<!-- ImageJ 1.x: images, ROIs, overlays and the interactive dialogs; ships with Fiji -->
+		<dependency>
+			<groupId>net.imagej</groupId>
+			<artifactId>ij</artifactId>
+		</dependency>
+
+		<!-- Test -->
+		<dependency>
+			<groupId>junit</groupId>
+			<artifactId>junit</artifactId>
+			<scope>test</scope>
+		</dependency>
+	</dependencies>
+</project>
