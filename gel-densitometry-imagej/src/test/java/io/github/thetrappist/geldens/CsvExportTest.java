@@ -34,7 +34,7 @@ public class CsvExportTest {
 		assertEquals(String.join(",", CsvExport.COLUMNS), lines[0]);
 		// band 1: 6 px at 13 = 78; background 6 px at 3 = 18; net 60
 		assertEquals("1,4,5,3,2,4,15,3,2,78,18,60,13,3,0,0", lines[1]);
-		// band 2 centred on (20.5, 6.5): top-left (19, round(5.5) = 6); all background
+		// band 2 centered on (20.5, 6.5): top-left (19, round(5.5) = 6); all background
 		assertEquals("2,19,6,3,2,19,16,3,2,18,18,0,3,3,0,0", lines[2]);
 	}
 

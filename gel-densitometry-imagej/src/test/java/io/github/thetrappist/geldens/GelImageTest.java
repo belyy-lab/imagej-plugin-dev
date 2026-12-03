@@ -91,8 +91,8 @@ public class GelImageTest {
 	}
 
 	@Test
-	public void snapFindsBandCentre() {
-		// A blurred horizontal band centred at (40.3, 20.7) on a background of 10.
+	public void snapFindsBandCenter() {
+		// A blurred horizontal band centered at (40.3, 20.7) on a background of 10.
 		final int w = 80, h = 40;
 		final FloatProcessor fp = new FloatProcessor(w, h);
 		for (int y = 0; y < h; y++) {

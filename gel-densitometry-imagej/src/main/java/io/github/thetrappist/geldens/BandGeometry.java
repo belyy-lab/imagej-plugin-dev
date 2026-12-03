@@ -9,8 +9,8 @@ public final class BandGeometry {
 	private BandGeometry() {}
 
 	/**
-	 * Centre of the pixel that contains {@code c}. Point clicks are stored as
-	 * pixel indices (or sub-pixel positions); either way the box is centred on
+	 * Center of the pixel that contains {@code c}. Point clicks are stored as
+	 * pixel indices (or sub-pixel positions); either way the box is centered on
 	 * the clicked pixel.
 	 */
 	public static double pixelCenter(final double c) {
@@ -18,7 +18,7 @@ public final class BandGeometry {
 	}
 
 	/**
-	 * Background box with the band's size, centred where the user put the
+	 * Background box with the band's size, centered where the user put the
 	 * background box (in case the user resized it).
 	 */
 	public static Box sameSizeAs(final Box band, final Box drawnBackground) {
@@ -44,10 +44,10 @@ public final class BandGeometry {
 
 	/**
 	 * All band/background pairs: the reference pair first, then one pair per
-	 * centre. Every band box has the reference band's size and every background
+	 * center. Every band box has the reference band's size and every background
 	 * box sits at the same offset from its band as the reference background.
 	 *
-	 * @param centers band centres as {x, y}, in ImageJ coordinates
+	 * @param centers band centers as {x, y}, in ImageJ coordinates
 	 */
 	public static List<BandPair> layout(final Box referenceBand,
 		final Box referenceBackground, final List<double[]> centers)
