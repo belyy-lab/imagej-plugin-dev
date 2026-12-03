@@ -9,6 +9,8 @@ parent: each plugin keeps `pom-scijava` as its parent). See README.md.
 - `gel-densitometry-imagej/`: interactive gel band densitometry. The interactive steps use
   the ImageJ 1.x API (`ij`); measuring, geometry and CSV code is plain Java with unit
   tests. Sample gels live in `test_data/` (gitignored; tests skip if it's missing).
+  Released as 0.1.0. Before changing it, bump the version to `0.2.0-SNAPSHOT` (pom.xml
+  and the jar name in its README).
 
 ## Build
 - Conda env `imagej-dev` (JDK 8 + Maven, from environment.yml).
