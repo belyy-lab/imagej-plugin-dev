@@ -24,9 +24,9 @@ public class MeasureGelBands implements Command {
 			"so that stronger bands give larger numbers.")
 	boolean darkBands = false;
 
-	@Parameter(label = "Snap boxes to band centre",
+	@Parameter(label = "Snap boxes to band center",
 		description = "Move each clicked box to the band's brightness-weighted " +
-			"centre near the click.")
+			"center near the click.")
 	boolean snapToCenter = false;
 
 	@Override
