@@ -8,6 +8,11 @@ is a self-contained Maven project in its own folder.
 | [astigsim-imagej](astigsim-imagej/) | Simulates astigmatic bead Z-stacks for 3D SMLM calibration |
 | [gel-densitometry-imagej](gel-densitometry-imagej/) | Measures gel band intensities with same-lane background subtraction |
 
+## Install a released plugin
+
+For plugins that have been released, check the "releases" tab, pick the release you want, and download a corresponding .jar file. Put it into the "plugins" subdirectory of your local Fiji installation. Restart Fiji and the plugin should be ready to use.
+
+
 ## Set up the build environment (once)
 
 [environment.yml](environment.yml) creates a conda environment with JDK 8 and Maven:
