@@ -13,8 +13,8 @@ import org.junit.Test;
 public class BandGeometryTest {
 
 	@Test
-	public void oddBoxIsCentredOnClickedPixel() {
-		// click in pixel 10 -> centre 10.5; a 5-wide box covers pixels 8..12
+	public void oddBoxIsCenteredOnClickedPixel() {
+		// click in pixel 10 -> center 10.5; a 5-wide box covers pixels 8..12
 		final Box b = Box.centeredAt(BandGeometry.pixelCenter(10.0),
 			BandGeometry.pixelCenter(20.7), 5, 3);
 		assertEquals(new Box(8, 19, 5, 3), b);
@@ -60,7 +60,7 @@ public class BandGeometryTest {
 	@Test
 	public void resizedBackgroundIsRestoredToBandSize() {
 		final Box band = new Box(0, 0, 10, 4);
-		final Box drawn = new Box(50, 50, 20, 8); // user enlarged it; centre (60, 54)
+		final Box drawn = new Box(50, 50, 20, 8); // user enlarged it; center (60, 54)
 		final Box bg = BandGeometry.sameSizeAs(band, drawn);
 		assertEquals(10, bg.width);
 		assertEquals(4, bg.height);

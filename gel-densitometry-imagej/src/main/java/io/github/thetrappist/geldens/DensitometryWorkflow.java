@@ -178,7 +178,7 @@ public final class DensitometryWorkflow {
 		IJ.setTool("multipoint");
 		final WaitForUserDialog dlg = new WaitForUserDialog(TITLE +
 			" - step 3 of 3",
-			"Click the centre of every OTHER band to measure\n" +
+			"Click the center of every OTHER band to measure\n" +
 				"(multi-point tool). Band 1 is already placed.\n \n" +
 				"To remove a point: Alt+click it. To move one: drag it.\n" +
 				"Click OK when done (no clicks = measure band 1 only).");

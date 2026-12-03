@@ -5,7 +5,7 @@ package io.github.thetrappist.geldens;
  * {@code y .. y+height-1}.
  * <p>
  * Coordinates follow ImageJ: pixel {@code i} spans {@code [i, i+1)}, so the
- * centre of pixel {@code i} is {@code i + 0.5} and {@code (x, y)} is the
+ * center of pixel {@code i} is {@code i + 0.5} and {@code (x, y)} is the
  * top-left corner.
  */
 public final class Box {
@@ -23,8 +23,8 @@ public final class Box {
 	}
 
 	/**
-	 * Box of the given size whose centre is as close as possible to
-	 * {@code (cx, cy)}. For odd sizes it is centred exactly on a pixel centre;
+	 * Box of the given size whose center is as close as possible to
+	 * {@code (cx, cy)}. For odd sizes it is centered exactly on a pixel center;
 	 * for even sizes it is off by at most half a pixel.
 	 */
 	public static Box centeredAt(final double cx, final double cy,

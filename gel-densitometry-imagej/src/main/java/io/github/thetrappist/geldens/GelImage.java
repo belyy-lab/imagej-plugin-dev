@@ -104,13 +104,13 @@ public final class GelImage {
 	}
 
 	/**
-	 * Moves a box centre to the band's brightness-weighted centre. Each pass
+	 * Moves a box center to the band's brightness-weighted center. Each pass
 	 * takes the mean of the box's border pixels as the local background,
-	 * weights each pixel by how far it is above that, and re-centres the box on
+	 * weights each pixel by how far it is above that, and re-centers the box on
 	 * the weighted mean position. Stops after {@code maxPasses} or when the
-	 * centre moves less than 0.5 px.
+	 * center moves less than 0.5 px.
 	 *
-	 * @return the refined centre {x, y}, or the starting centre if the box
+	 * @return the refined center {x, y}, or the starting center if the box
 	 *         holds no signal above its border
 	 */
 	public double[] refineCenter(final double cx, final double cy,

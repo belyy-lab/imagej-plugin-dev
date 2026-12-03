@@ -67,7 +67,7 @@ One row per band; band 1 is the reference band.
 |---|---|
 | `MeasureGelBands` | The SciJava `Command`: menu entry and options dialog |
 | `DensitometryWorkflow` | The interactive steps (ImageJ 1.x dialogs, ROIs, overlay), results table, CSV saving |
-| `Box`, `BandPair`, `BandGeometry` | Region geometry: sizes, centring, background offsets, edge checks |
+| `Box`, `BandPair`, `BandGeometry` | Region geometry: sizes, centering, background offsets, edge checks |
 | `GelImage`, `BandResult` | Pixel values, inversion, saturation, sums, center snapping |
 | `CsvExport` | CSV format (always `.` as the decimal separator) |
 
