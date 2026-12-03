@@ -7,7 +7,7 @@ background box sits at the same position relative to its band.
 
 ## Installation
 
-Add the "gel-densitometry-imagej-0.1.0-SNAPSHOT.jar" file into the "plugins"
+Add the "gel-densitometry-imagej-0.1.0.jar" file into the "plugins"
 directory of your Fiji installation. Then, restart Fiji.
 
 ## Use
