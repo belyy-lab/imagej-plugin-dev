@@ -27,6 +27,7 @@ parent: each plugin keeps `pom-scijava` as its parent). See README.md.
 - Work on a feature branch, never commit directly to `main` (the very first commit of
   this new repository excepted, if the user asks for it).
 - Never push, open PRs, create remote repositories, or rewrite history unless explicitly asked.
-- Commits are authored as "Claude <noreply@anthropic.com>" via `GIT_AUTHOR_*` in
-  `.claude/settings.local.json`; the user remains the committer. Before committing,
-  confirm `GIT_AUTHOR_NAME` is set; if not, pass `--author="Claude <noreply@anthropic.com>"`.
+- The user is the author and committer of every commit (git's own user config; don't
+  override it with `--author` or `GIT_AUTHOR_*`). End every commit message Claude writes
+  with the trailer `Assisted-by: Claude <noreply@anthropic.com>`, instead of a
+  `Co-Authored-By` line.
