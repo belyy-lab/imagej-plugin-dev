@@ -17,7 +17,7 @@
 
 	<groupId>io.github.thetrappist</groupId>
 	<artifactId>gel-densitometry-imagej</artifactId>
-	<version>0.1.0</version>
+	<version>0.1.1</version>
 
 	<name>Gel Densitometry</name>
 	<description>Fiji command for measuring gel band intensities with same-lane background subtraction.</description>
