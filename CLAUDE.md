@@ -18,8 +18,9 @@ parent: each plugin keeps `pom-scijava` as its parent). See README.md.
   one plugin: add `-pl <folder>`.
 - Target Java 8 bytecode (pom-scijava 40.0.0, matching the user's Fiji with Java 8).
 - When adding a plugin, add it to the root `<modules>` and the README table.
-- Fiji is at `C:\Vlad-local\Software\Fiji.app`. Don't install into or modify it without
-  asking; headless checks may read its jars.
+- Don't install or modify the local Fiji.
+- If accessing a local Fiji installation is needed for testing, ask the user
+explicitly for its location and for permission to use it.
 - Tests must not use CommandService with process=true (that saves parameter values to
   the user's preferences); inject commands directly instead.
 
